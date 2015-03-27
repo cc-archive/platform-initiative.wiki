@@ -1,3 +1,5 @@
+These threshold and guiding questions help to determine what platforms to work with and how to begin outreach to these platforms. 
+
 ### Part one: About the Platform
 1. Does the platform share content publicly?
 1. Does the platform allow or want to allow content to move on and/or off the platform? 
