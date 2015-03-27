@@ -21,7 +21,7 @@ These threshold and guiding questions help to determine what platforms to work w
 1. How might we increase interaction between this platform’s users and users of other platforms?
 
 ### Part three: Outreach strategy
-1. What are one or two things we want to do with the platform, given our [Theory of Change](https://github.com/creativecommons/platform-initiative/wiki/Theory-of-Change) and the platform’s goals?
+1. What are one or two things we want to do with the platform, given our [Theory of Change](https://github.com/creativecommons/platform-initiative/wiki/0:--Theory-of-Change) and the platform’s goals?
 1. What is the value proposition for the platform? Consider:
  1. Value for the users
  1. Value for the platform (product team, developer community if applicable)
